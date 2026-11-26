@@ -1,8 +1,8 @@
 {
   "name": "maru",
   "displayName": "Maru",
-  "version": "0.1.4",
-  "description": "Start here: connects your agent to Maru. Every other Maru plugin needs it. Brings the Maru MCP server for your account and your module checkout, and the Maru entry skill.",
+  "version": "0.1.5",
+  "description": "Make instruments, effects, presets and plug-ins with Maru from your agent. Connects your Maru account and module checkout, with skills to make presets, build and publish plug-ins from any framework, target hardware and check accessibility.",
   "author": {
     "name": "Maru Audio",
     "url": "https://maru.audio"

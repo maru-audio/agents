@@ -15,50 +15,6 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
-    },
-    {
-      "name": "maru-presets",
-      "source": {
-        "source": "local",
-        "path": "./plugins/maru-presets"
-      },
-      "policy": {
-        "installation": "AVAILABLE"
-      },
-      "category": "Productivity"
-    },
-    {
-      "name": "maru-create",
-      "source": {
-        "source": "local",
-        "path": "./plugins/maru-create"
-      },
-      "policy": {
-        "installation": "AVAILABLE"
-      },
-      "category": "Productivity"
-    },
-    {
-      "name": "maru-hardware",
-      "source": {
-        "source": "local",
-        "path": "./plugins/maru-hardware"
-      },
-      "policy": {
-        "installation": "AVAILABLE"
-      },
-      "category": "Productivity"
-    },
-    {
-      "name": "maru-plugin-ui",
-      "source": {
-        "source": "local",
-        "path": "./plugins/maru-plugin-ui"
-      },
-      "policy": {
-        "installation": "AVAILABLE"
-      },
-      "category": "Productivity"
     }
   ]
 }

@@ -1,16 +1,10 @@
 # Maru agent plugins
 
-Maru's agent plugins: start with Maru, then add Presets to play, Create to build and publish, Hardware for devices and Plug-in UI for accessibility.
-
-Add this repository as a plugin marketplace once, then install the plugins you want. `maru` brings the Maru MCP server and sign-in; every other plugin adds skills for one kind of work and uses that server.
+Maru's agent plugins: the Maru plugin brings the Maru MCP servers and every Maru skill.
 
 | Plugin | Name | For | Skills |
 | --- | --- | --- | --- |
-| `maru` | Maru | Everyone: install this first | `maru-agent`, `debug-toolchain` |
-| `maru-presets` | Maru Presets | Musicians and sound designers using Maru modules | `make-presets` |
-| `maru-create` | Maru Create | Developers and makers building and releasing plug-ins | `create-module`, `new-synth`, `find-module`, `add-parameter`, `verify-module`, `check-build`, `list-plugin`, `list-on-marketplace` |
-| `maru-hardware` | Maru Hardware | Hardware makers and firmware developers | `build-for-hardware` |
-| `maru-plugin-ui` | Maru Plug-in UI | Anyone designing a plug-in interface | `plugin-accessibility` |
+| `maru` | Maru | Players making presets, builders making and publishing plug-ins, hardware makers | `maru-agent`, `make-presets`, `create-module`, `new-synth`, `find-module`, `add-parameter`, `verify-module`, `check-build`, `list-plugin`, `list-on-marketplace`, `build-for-hardware`, `plugin-accessibility`, `debug-toolchain` |
 
 ## Install
 
@@ -19,30 +13,22 @@ Add this repository as a plugin marketplace once, then install the plugins you w
 ```sh
 claude plugin marketplace add maru-audio/agents
 claude plugin install maru@maru
-claude plugin install maru-presets@maru
-claude plugin install maru-create@maru
-claude plugin install maru-hardware@maru
-claude plugin install maru-plugin-ui@maru
 ```
 
-Installing a group also installs `maru`. Then run `/mcp`, choose the Maru server and **Authenticate**.
+Then run `/mcp`, choose the Maru server and **Authenticate**.
 
 **Claude Desktop and claude.ai**
 
-In the plugin settings choose **Add marketplace**, enter `maru-audio/agents` and **Sync**, then install the plugins you want.
+In the plugin settings choose **Add marketplace**, enter `maru-audio/agents` and **Sync**, then add the plugin.
 
 **Codex**
 
 ```sh
 codex plugin marketplace add maru-audio/agents
 codex plugin add maru@maru
-codex plugin add maru-presets@maru
-codex plugin add maru-create@maru
-codex plugin add maru-hardware@maru
-codex plugin add maru-plugin-ui@maru
 ```
 
-Codex does not install dependencies, so add `maru` with any group.
+Then run `codex mcp login maru`.
 
 ## About this repository
 

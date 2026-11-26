@@ -5,14 +5,14 @@
     "url": "https://maru.audio"
   },
   "metadata": {
-    "description": "Maru's agent plugins: start with Maru, then add Presets to play, Create to build and publish, Hardware for devices and Plug-in UI for accessibility."
+    "description": "Maru's agent plugins: the Maru plugin brings the Maru MCP servers and every Maru skill."
   },
   "plugins": [
     {
       "name": "maru",
       "displayName": "Maru",
       "source": "./plugins/maru",
-      "description": "Start here: connects your agent to Maru. Every other Maru plugin needs it. Brings the Maru MCP server for your account and your module checkout, and the Maru entry skill.",
+      "description": "Make instruments, effects, presets and plug-ins with Maru from your agent. Connects your Maru account and module checkout, with skills to make presets, build and publish plug-ins from any framework, target hardware and check accessibility.",
       "category": "productivity",
       "tags": [
         "audio",
@@ -22,61 +22,6 @@
         "vst3",
         "dsp",
         "mcp"
-      ]
-    },
-    {
-      "name": "maru-presets",
-      "displayName": "Maru Presets",
-      "source": "./plugins/maru-presets",
-      "description": "For players: describe a sound, get a preset for a Maru instrument. No code needed; find factory presets by how they sound, shape them, preview and save them.",
-      "category": "productivity",
-      "tags": [
-        "presets",
-        "sound design",
-        "synth",
-        "racks"
-      ]
-    },
-    {
-      "name": "maru-create",
-      "displayName": "Maru Create",
-      "source": "./plugins/maru-create",
-      "description": "For builders: make, test and publish instruments, effects and MIDI tools. Start a module or synth, fork a community one, add controls, check builds, and list any plug-in (JUCE, iPlug2 and others) on Maru.",
-      "category": "productivity",
-      "tags": [
-        "dsp",
-        "synth",
-        "plugin",
-        "vst3",
-        "clap",
-        "au",
-        "publish"
-      ]
-    },
-    {
-      "name": "maru-hardware",
-      "displayName": "Maru Hardware",
-      "source": "./plugins/maru-hardware",
-      "description": "For devices: run Maru modules and firmware on music hardware. Device targets, firmware forks, control mappings and MIDI-controller apps, from the exact device's evidence.",
-      "category": "productivity",
-      "tags": [
-        "hardware",
-        "firmware",
-        "embedded",
-        "midi controller"
-      ]
-    },
-    {
-      "name": "maru-plugin-ui",
-      "displayName": "Maru Plug-in UI",
-      "source": "./plugins/maru-plugin-ui",
-      "description": "For any plug-in: make its controls and interface accessible to everyone. Names, groups and units, keyboard, screen readers, contrast and scaling, in any framework.",
-      "category": "productivity",
-      "tags": [
-        "accessibility",
-        "ui",
-        "plugin",
-        "screen reader"
       ]
     }
   ]
