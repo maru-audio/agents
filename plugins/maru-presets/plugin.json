@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "maru-presets",
   "version": "0.1.4",
-  "description": "Make and save presets for Maru instruments and effects by describing the sound, without writing code.",
+  "description": "For players: describe a sound, get a preset for a Maru instrument. No code needed; find factory presets by how they sound, shape them, preview and save them.",
   "author": {
     "name": "Maru Audio",
     "url": "https://maru.audio"

@@ -39,17 +39,6 @@
       "category": "Productivity"
     },
     {
-      "name": "maru-publish",
-      "source": {
-        "source": "local",
-        "path": "./plugins/maru-publish"
-      },
-      "policy": {
-        "installation": "AVAILABLE"
-      },
-      "category": "Productivity"
-    },
-    {
       "name": "maru-hardware",
       "source": {
         "source": "local",

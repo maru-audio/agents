@@ -2,7 +2,7 @@
   "name": "maru",
   "displayName": "Maru",
   "version": "0.1.4",
-  "description": "The Maru MCP server for your account and your module checkout, with the Maru entry skill. Install it first; the other Maru plugins add skills for presets, creating, publishing, hardware and plug-in UI.",
+  "description": "Start here: connects your agent to Maru. Every other Maru plugin needs it. Brings the Maru MCP server for your account and your module checkout, and the Maru entry skill.",
   "author": {
     "name": "Maru Audio",
     "url": "https://maru.audio"
@@ -22,5 +22,6 @@
   "documentationUrl": "https://maru.audio/docs/mcp",
   "supportUrl": "https://maru.audio/contact",
   "privacyPolicyUrl": "https://maru.audio/privacy",
-  "termsOfServiceUrl": "https://maru.audio/terms"
+  "termsOfServiceUrl": "https://maru.audio/terms",
+  "icon": "./assets/logo.png"
 }

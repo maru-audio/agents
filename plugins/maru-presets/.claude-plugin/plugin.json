@@ -2,7 +2,7 @@
   "name": "maru-presets",
   "displayName": "Maru Presets",
   "version": "0.1.4",
-  "description": "Make and save presets for Maru instruments and effects by describing the sound, without writing code.",
+  "description": "For players: describe a sound, get a preset for a Maru instrument. No code needed; find factory presets by how they sound, shape them, preview and save them.",
   "author": {
     "name": "Maru Audio",
     "url": "https://maru.audio"
@@ -20,6 +20,7 @@
   "supportUrl": "https://maru.audio/contact",
   "privacyPolicyUrl": "https://maru.audio/privacy",
   "termsOfServiceUrl": "https://maru.audio/terms",
+  "icon": "./assets/logo.png",
   "dependencies": [
     "maru"
   ]

@@ -2,7 +2,7 @@
   "name": "maru-hardware",
   "displayName": "Maru Hardware",
   "version": "0.1.4",
-  "description": "Build or adapt Maru modules, community firmware and MIDI-controller apps for exact music devices.",
+  "description": "For devices: run Maru modules and firmware on music hardware. Device targets, firmware forks, control mappings and MIDI-controller apps, from the exact device's evidence.",
   "author": {
     "name": "Maru Audio",
     "url": "https://maru.audio"
@@ -20,6 +20,7 @@
   "supportUrl": "https://maru.audio/contact",
   "privacyPolicyUrl": "https://maru.audio/privacy",
   "termsOfServiceUrl": "https://maru.audio/terms",
+  "icon": "./assets/logo.png",
   "dependencies": [
     "maru"
   ]

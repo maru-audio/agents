@@ -2,7 +2,7 @@
   "name": "maru-plugin-ui",
   "displayName": "Maru Plug-in UI",
   "version": "0.1.4",
-  "description": "Review and improve plug-in interfaces and parameters for accessibility: names, groups, units, keyboard, screen readers, contrast and scaling.",
+  "description": "For any plug-in: make its controls and interface accessible to everyone. Names, groups and units, keyboard, screen readers, contrast and scaling, in any framework.",
   "author": {
     "name": "Maru Audio",
     "url": "https://maru.audio"
@@ -20,6 +20,7 @@
   "supportUrl": "https://maru.audio/contact",
   "privacyPolicyUrl": "https://maru.audio/privacy",
   "termsOfServiceUrl": "https://maru.audio/terms",
+  "icon": "./assets/logo.png",
   "dependencies": [
     "maru"
   ]

@@ -2,7 +2,7 @@
   "name": "maru-create",
   "displayName": "Maru Create",
   "version": "0.1.4",
-  "description": "Create, extend and verify Maru instruments, effects and MIDI tools: start a module or synth, fork a community module, add parameters, check builds.",
+  "description": "For builders: make, test and publish instruments, effects and MIDI tools. Start a module or synth, fork a community one, add controls, check builds, and list any plug-in (JUCE, iPlug2 and others) on Maru.",
   "author": {
     "name": "Maru Audio",
     "url": "https://maru.audio"
@@ -16,12 +16,14 @@
     "plugin",
     "vst3",
     "clap",
-    "au"
+    "au",
+    "publish"
   ],
   "documentationUrl": "https://maru.audio/docs/mcp",
   "supportUrl": "https://maru.audio/contact",
   "privacyPolicyUrl": "https://maru.audio/privacy",
   "termsOfServiceUrl": "https://maru.audio/terms",
+  "icon": "./assets/logo.png",
   "dependencies": [
     "maru"
   ]

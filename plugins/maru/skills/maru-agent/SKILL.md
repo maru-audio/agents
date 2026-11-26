@@ -40,8 +40,8 @@ has its own steps, rules, checks and report:
 | Make or save presets for an existing module, without writing code     | `make-presets`                                                                                           |
 | Review or improve a plug-in interface's accessibility                  | `plugin-accessibility`                                                                                   |
 
-They ship in the Maru agent plugins, grouped by job (create, presets, publish,
-hardware, plug-in UI). If one is not installed, read
+They ship in the Maru agent plugins, grouped by job (presets, create, hardware,
+plug-in UI). If one is not installed, read
 `skills/<name>/SKILL.md` from https://github.com/maru-audio/maru-skill and
 follow it.
 
