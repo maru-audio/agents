@@ -1,0 +1,26 @@
+{
+  "name": "maru",
+  "displayName": "Maru",
+  "version": "0.1.4",
+  "description": "The Maru MCP server for your account and your module checkout, with the Maru entry skill. Install it first; the other Maru plugins add skills for presets, creating, publishing, hardware and plug-in UI.",
+  "author": {
+    "name": "Maru Audio",
+    "url": "https://maru.audio"
+  },
+  "homepage": "https://maru.audio/mcp",
+  "repository": "https://github.com/maru-audio/agents",
+  "license": "MIT",
+  "keywords": [
+    "audio",
+    "music",
+    "synth",
+    "plugin",
+    "vst3",
+    "dsp",
+    "mcp"
+  ],
+  "documentationUrl": "https://maru.audio/docs/mcp",
+  "supportUrl": "https://maru.audio/contact",
+  "privacyPolicyUrl": "https://maru.audio/privacy",
+  "termsOfServiceUrl": "https://maru.audio/terms"
+}

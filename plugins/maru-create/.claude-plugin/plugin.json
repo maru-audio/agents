@@ -1,0 +1,28 @@
+{
+  "name": "maru-create",
+  "displayName": "Maru Create",
+  "version": "0.1.4",
+  "description": "Create, extend and verify Maru instruments, effects and MIDI tools: start a module or synth, fork a community module, add parameters, check builds.",
+  "author": {
+    "name": "Maru Audio",
+    "url": "https://maru.audio"
+  },
+  "homepage": "https://maru.audio/mcp",
+  "repository": "https://github.com/maru-audio/agents",
+  "license": "MIT",
+  "keywords": [
+    "dsp",
+    "synth",
+    "plugin",
+    "vst3",
+    "clap",
+    "au"
+  ],
+  "documentationUrl": "https://maru.audio/docs/mcp",
+  "supportUrl": "https://maru.audio/contact",
+  "privacyPolicyUrl": "https://maru.audio/privacy",
+  "termsOfServiceUrl": "https://maru.audio/terms",
+  "dependencies": [
+    "maru"
+  ]
+}

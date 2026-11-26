@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "maru-create",
+  "version": "0.1.4",
+  "description": "Create, extend and verify Maru instruments, effects and MIDI tools: start a module or synth, fork a community module, add parameters, check builds.",
+  "author": {
+    "name": "Maru Audio",
+    "url": "https://maru.audio"
+  },
+  "homepage": "https://maru.audio/mcp",
+  "repository": "https://github.com/maru-audio/agents",
+  "license": "MIT",
+  "keywords": [
+    "dsp",
+    "synth",
+    "plugin",
+    "vst3",
+    "clap",
+    "au"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Maru Create",
+        "shortDescription": "Build instruments and effects",
+        "longDescription": "Build your own instruments, effects, MIDI tools and samplers with Maru. Start from a brief or a template, fork a community module with its credit kept, add controls through the sound and the interface, verify from rendered audio and screenshots, and follow plug-in builds.\n\nNeeds the Maru plugin, which brings the Maru MCP server and sign-in.",
+        "developerName": "Maru Audio",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://maru.audio/mcp",
+        "supportURL": "https://maru.audio/contact",
+        "privacyPolicyURL": "https://maru.audio/privacy",
+        "termsOfServiceURL": "https://maru.audio/terms",
+        "defaultPrompt": [
+          "Start a tape delay effect that darkens as the repeats fade.",
+          "Find a community chorus I could fork and explain how it works.",
+          "Add a drive knob to my synth and check it in a render."
+        ],
+        "brandColor": "#000000",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

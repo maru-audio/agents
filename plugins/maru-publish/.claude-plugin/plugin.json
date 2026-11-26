@@ -1,0 +1,26 @@
+{
+  "name": "maru-publish",
+  "displayName": "Maru Publish",
+  "version": "0.1.4",
+  "description": "Publish a Maru module or list a plug-in built with JUCE, iPlug2, DPF, nih-plug or any framework on Maru and its marketplace.",
+  "author": {
+    "name": "Maru Audio",
+    "url": "https://maru.audio"
+  },
+  "homepage": "https://maru.audio/mcp",
+  "repository": "https://github.com/maru-audio/agents",
+  "license": "MIT",
+  "keywords": [
+    "marketplace",
+    "publish",
+    "juce",
+    "iplug2"
+  ],
+  "documentationUrl": "https://maru.audio/docs/mcp",
+  "supportUrl": "https://maru.audio/contact",
+  "privacyPolicyUrl": "https://maru.audio/privacy",
+  "termsOfServiceUrl": "https://maru.audio/terms",
+  "dependencies": [
+    "maru"
+  ]
+}

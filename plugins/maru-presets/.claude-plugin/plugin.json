@@ -1,0 +1,26 @@
+{
+  "name": "maru-presets",
+  "displayName": "Maru Presets",
+  "version": "0.1.4",
+  "description": "Make and save presets for Maru instruments and effects by describing the sound, without writing code.",
+  "author": {
+    "name": "Maru Audio",
+    "url": "https://maru.audio"
+  },
+  "homepage": "https://maru.audio/mcp",
+  "repository": "https://github.com/maru-audio/agents",
+  "license": "MIT",
+  "keywords": [
+    "presets",
+    "sound design",
+    "synth",
+    "racks"
+  ],
+  "documentationUrl": "https://maru.audio/docs/mcp",
+  "supportUrl": "https://maru.audio/contact",
+  "privacyPolicyUrl": "https://maru.audio/privacy",
+  "termsOfServiceUrl": "https://maru.audio/terms",
+  "dependencies": [
+    "maru"
+  ]
+}

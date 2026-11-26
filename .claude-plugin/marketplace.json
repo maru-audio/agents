@@ -1,0 +1,89 @@
+{
+  "name": "maru",
+  "owner": {
+    "name": "Maru Audio",
+    "url": "https://maru.audio"
+  },
+  "metadata": {
+    "description": "Maru's agent plugins: the Maru MCP server and skills for presets, creating, publishing, hardware and plug-in UI."
+  },
+  "plugins": [
+    {
+      "name": "maru",
+      "source": "./plugins/maru",
+      "description": "The Maru MCP server for your account and your module checkout, with the Maru entry skill. Install it first; the other Maru plugins add skills for presets, creating, publishing, hardware and plug-in UI.",
+      "category": "productivity",
+      "tags": [
+        "audio",
+        "music",
+        "synth",
+        "plugin",
+        "vst3",
+        "dsp",
+        "mcp"
+      ]
+    },
+    {
+      "name": "maru-presets",
+      "source": "./plugins/maru-presets",
+      "description": "Make and save presets for Maru instruments and effects by describing the sound, without writing code.",
+      "category": "productivity",
+      "tags": [
+        "presets",
+        "sound design",
+        "synth",
+        "racks"
+      ]
+    },
+    {
+      "name": "maru-create",
+      "source": "./plugins/maru-create",
+      "description": "Create, extend and verify Maru instruments, effects and MIDI tools: start a module or synth, fork a community module, add parameters, check builds.",
+      "category": "productivity",
+      "tags": [
+        "dsp",
+        "synth",
+        "plugin",
+        "vst3",
+        "clap",
+        "au"
+      ]
+    },
+    {
+      "name": "maru-publish",
+      "source": "./plugins/maru-publish",
+      "description": "Publish a Maru module or list a plug-in built with JUCE, iPlug2, DPF, nih-plug or any framework on Maru and its marketplace.",
+      "category": "productivity",
+      "tags": [
+        "marketplace",
+        "publish",
+        "juce",
+        "iplug2"
+      ]
+    },
+    {
+      "name": "maru-hardware",
+      "source": "./plugins/maru-hardware",
+      "description": "Build or adapt Maru modules, community firmware and MIDI-controller apps for exact music devices.",
+      "category": "productivity",
+      "tags": [
+        "hardware",
+        "firmware",
+        "embedded",
+        "midi controller"
+      ]
+    },
+    {
+      "name": "maru-plugin-ui",
+      "source": "./plugins/maru-plugin-ui",
+      "description": "Review and improve plug-in interfaces and parameters for accessibility: names, groups, units, keyboard, screen readers, contrast and scaling.",
+      "category": "productivity",
+      "tags": [
+        "accessibility",
+        "ui",
+        "plugin",
+        "screen reader"
+      ]
+    }
+  ]
+}

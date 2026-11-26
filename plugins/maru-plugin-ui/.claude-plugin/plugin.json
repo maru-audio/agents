@@ -1,0 +1,26 @@
+{
+  "name": "maru-plugin-ui",
+  "displayName": "Maru Plug-in UI",
+  "version": "0.1.4",
+  "description": "Review and improve plug-in interfaces and parameters for accessibility: names, groups, units, keyboard, screen readers, contrast and scaling.",
+  "author": {
+    "name": "Maru Audio",
+    "url": "https://maru.audio"
+  },
+  "homepage": "https://maru.audio/mcp",
+  "repository": "https://github.com/maru-audio/agents",
+  "license": "MIT",
+  "keywords": [
+    "accessibility",
+    "ui",
+    "plugin",
+    "screen reader"
+  ],
+  "documentationUrl": "https://maru.audio/docs/mcp",
+  "supportUrl": "https://maru.audio/contact",
+  "privacyPolicyUrl": "https://maru.audio/privacy",
+  "termsOfServiceUrl": "https://maru.audio/terms",
+  "dependencies": [
+    "maru"
+  ]
+}
