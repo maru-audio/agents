@@ -1,6 +1,6 @@
 ---
 name: make-presets
-description: Make and save presets for Maru instruments and effects by describing a sound, without writing code. Use when someone wants a preset, a sound for a module, a variation of a factory preset ("darker", "longer tail"), or to save and share sounds they made with a Maru module.
+description: "Make and save presets for Maru instruments and effects by describing a sound, without writing code. Use when someone wants a preset, a sound for a module, a variation of a factory preset (\"darker\", \"longer tail\"), or to save and share sounds they made with a Maru module."
 ---
 
 Help the user get the sound they describe out of an existing Maru module. This
